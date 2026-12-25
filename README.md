@@ -1,4 +1,4 @@
-<img src="./assets/core.svg" width="100%" alt="Muhammad Umar Majeed, Full Stack Developer, beside a spinning atom core">
+<img src="./core.svg" width="100%" alt="Muhammad Umar Majeed, Full Stack Developer, beside a spinning atom core">
 
 <div align="center">
 
@@ -8,21 +8,21 @@
 
 </div>
 
-<img src="./assets/boot.svg" width="100%" alt="NOVA boot sequence: React, Node, ASP.NET Core, Python, LLM APIs, JWT, RBAC and MFA">
+<img src="./boot.svg" width="100%" alt="NOVA boot sequence: React, Node, ASP.NET Core, Python, LLM APIs, JWT, RBAC and MFA">
 
-<img src="./assets/divider.svg" width="100%" alt="">
+<img src="./divider.svg" width="100%" alt="">
 
 ## Power systems
 
-<img src="./assets/skills.svg" width="100%" alt="Frontend: React, JavaScript, HTML, CSS, Bootstrap. Backend: C#, ASP.NET, Node, Flask, Python. Data: SQL, MongoDB, SQLite, EF Core, Excel">
+<img src="./skills.svg" width="100%" alt="Frontend: React, JavaScript, HTML, CSS, Bootstrap. Backend: C#, ASP.NET, Node, Flask, Python. Data: SQL, MongoDB, SQLite, EF Core, Excel">
 
-<img src="./assets/divider.svg" width="100%" alt="">
+<img src="./divider.svg" width="100%" alt="">
 
 ## Missions
 
-<img src="./assets/projects.svg" width="100%" alt="Projects: AI Assistant, SMAPS, EYEONIC and Weather App">
+<img src="./projects.svg" width="100%" alt="Projects: AI Assistant, SMAPS, EYEONIC and Weather App">
 
-<img src="./assets/divider.svg" width="100%" alt="">
+<img src="./divider.svg" width="100%" alt="">
 
 ## Credentials
 
