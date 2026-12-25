@@ -1,114 +1,28 @@
 <div align="center">
 
-<!-- Enchanted Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,50:1c1427,100:d3a625&height=230&section=header&text=Umar%20Majeed&fontSize=58&fontColor=f5e6c4&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20Backend%20Wizard&descSize=20&descAlignY=62" alt="Umar Majeed, Full Stack Developer" />
-
-<!-- Animated Typing Spell -->
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=21&duration=3200&pause=1100&color=D3A625&center=true&vCenter=true&width=700&lines=I+solemnly+swear+that+I+am+up+to+good+code.;Brewing+web%2C+mobile+%26+AI-powered+apps.;Python+%7C+Flask+%7C+Flutter+%7C+REST+APIs;Alohomora!+Welcome+to+my+GitHub+vault." alt="Animated Harry Potter typing intro" />
-
-<!-- Badges -->
-<p>
-  <a href="https://smumarmajeed.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-740001?style=for-the-badge&logo=githubpages&logoColor=D3A625" alt="Portfolio" />
+  <!-- Animated Typing Header -->
+  <a href="https://github.com/smumarmajeed">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=900&color=00F5D4&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=95&lines=MUHAMMAD+UMAR+MAJEED;Full+Stack+Engineer+%7C+AI+%26+Cloud+Builder" alt="Typing SVG" />
   </a>
-  <a href="https://www.linkedin.com/in/umar-majeed">
-    <img src="https://img.shields.io/badge/LinkedIn-0E1A40?style=for-the-badge&logo=linkedin&logoColor=D3A625" alt="LinkedIn" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=smumarmajeed&label=Owls%20Received&color=d3a625&style=for-the-badge" alt="Profile Views" />
-</p>
 
-<!-- Subtle Golden Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+  <p align="center">
+    <img src="https://komarev.com/ghpvc/?username=smumarmajeed&style=for-the-badge&color=00F5D4&label=PROFILE+VIEWS" alt="Profile views" />
+    <img src="https://img.shields.io/badge/Location-Karachi%2C%20PK-0B0F19?style=for-the-badge&logo=googlemaps&logoColor=00F5D4" alt="Location" />
+    <img src="https://img.shields.io/badge/OCI%20AI%20Foundations-85%25-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="OCI AI" />
+    <img src="https://img.shields.io/badge/Status-Open%20to%20Build-7B2CBF?style=for-the-badge&logo=githubactions&logoColor=white" alt="Status" />
+  </p>
 
-</div>
+  <!-- Animated Wave Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E1B4B,100:00F5D4&height=120&section=header&text=Turning%20Imagination%20Into%20Deployable%20Systems&fontSize=22&fontColor=FFFFFF&fontAlignY=38&animation=twinkling" width="100%" alt="Wave header" />
 
-## ⚡ The Marauder's Bio
-
-> *"It is our choices, Harry, that show what we truly are, far more than our abilities."*
-
-I'm a **BSCS student at KIET** and a **Full Stack Developer** specializing in the dark arts of **backend architecture**. I conjure clean, scalable systems using **Python, Flask, and REST APIs**, while currently studying **LLMs, Generative AI, and Cybersecurity** in the Restricted Section of the library.
-
----
-
-## 📜 Quest Log (Featured Projects)
-
-| Artifact | Enchantment | School of Magic |
-| :--- | :--- | :--- |
-| **BizMind AI** | AI-powered Flutter application | Mobile, AI |
-| **Smart Assessment** | AI-based assessment generation system | AI |
-| **SMAPS** | Secure management and tracking platform | Defense Against the Dark Arts (Security) |
-| **EYEONIC** | Eyewear e-commerce application | E-commerce |
-
----
-
-## 🪄 Spellbook & Potions (Tech Stack)
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,nodejs,java,cs,dotnet,dart,flutter,js,react,angular,html,css,mongodb,mysql,firebase,git,github,vscode&perline=10&theme=dark" alt="Tech Stack" />
 </div>
 
 ---
 
-## 🔮 Interactive 3D Artifact: The Elder Core
+### `⚡` Executive Telemetry
 
-Drag to rotate this enchanted polyhedron in real time:
-
-```stl
-solid elder_core
-facet normal 0 0 0
- outer loop
-  vertex 0 0 1.6
-  vertex 1 0 0
-  vertex 0 1 0
- endloop
-endfacet
-facet normal 0 0 0
- outer loop
-  vertex 0 0 1.6
-  vertex 0 1 0
-  vertex -1 0 0
- endloop
-endfacet
-facet normal 0 0 0
- outer loop
-  vertex 0 0 1.6
-  vertex -1 0 0
-  vertex 0 -1 0
- endloop
-endfacet
-facet normal 0 0 0
- outer loop
-  vertex 0 0 1.6
-  vertex 0 -1 0
-  vertex 1 0 0
- endloop
-endfacet
-facet normal 0 0 0
- outer loop
-  vertex 0 0 -1.6
-  vertex 0 1 0
-  vertex 1 0 0
- endloop
-endfacet
-facet normal 0 0 0
- outer loop
-  vertex 0 0 -1.6
-  vertex -1 0 0
-  vertex 0 1 0
- endloop
-endfacet
-facet normal 0 0 0
- outer loop
-  vertex 0 0 -1.6
-  vertex 0 -1 0
-  vertex -1 0 0
- endloop
-endfacet
-facet normal 0 0 0
- outer loop
-  vertex 0 0 -1.6
-  vertex 1 0 0
-  vertex 0 -1 0
- endloop
-endfacet
-endsolid elder_core
+```diff
++ "A coder is not just writing code; they are turning imagination into something the world can run."
+! Focus   : Full-Stack Web Apps, LLM Systems, Secure RBAC/MFA Architectures & Mobile
+@ Base    : Karachi, Pakistan  |  BSCS @ KIET (2024–2027)
+# Shipped : Upwork Full-Stack Delivery • AI Assistant • SMAPS • EYEONIC
