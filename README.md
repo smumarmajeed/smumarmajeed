@@ -42,4 +42,4 @@
 
 </div>
 
-<img src="./assets/footer.svg" width="100%" alt="NOVA: thanks for visiting">
+<img src="./footer.svg" width="100%" alt="NOVA: thanks for visiting">
