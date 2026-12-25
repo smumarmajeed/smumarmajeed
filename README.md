@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Umar Majeed, Full Stack Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:3DE8FF,100:A879FF&height=230&section=header&text=UMAR%20MAJEED&fontSize=60&fontColor=ffffff&animation=twinkling&desc=Full%20Stack%20Developer&descSize=22&descAlignY=62" alt="Umar Majeed, Full Stack Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3DE8FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Python+%2B+Flask+%2B+Flutter;Building+AI-Powered+Applications;AEGIS%3A+Ready+for+the+next+mission" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=800&color=3DE8FF&center=true&vCenter=true&width=700&lines=AEGIS+%3E+Booting+system...;AEGIS+%3E+Identity+confirmed%3A+Umar+Majeed;AEGIS+%3E+Role%3A+Full+Stack+Developer;NULL-9+%3E+Intrusion+attempt...;AEGIS+%3E+Threat+contained+with+clean+code" alt="AI boot sequence" />
 
 <br/>
 
@@ -10,18 +10,17 @@
 
 </div>
 
-## 🧬 Pilot file
+## 🧬 Pilot File
 
-- 🎓 BSCS student at KIET
-- 💻 Full Stack Developer with a love for backend work
-- 🐍 Working with Python, Flask and REST APIs
-- 🤖 Exploring AI, LLMs and Generative AI
-- 🔐 Interested in cybersecurity
-- 🌱 Constantly building real-world projects
-
-## ⚙️ Active modules
-
-<img src="./assets/modules.svg" width="100%" alt="Frontend, backend, mobile and AI modules" />
+```yaml
+name: Umar Majeed
+role: Full Stack Developer
+education: BSCS Student at KIET
+core_systems: [Python, Flask, REST APIs]
+exploring: [AI, LLMs, Generative AI]
+interests: [Cybersecurity]
+status: Constantly building real-world projects
+```
 
 ## 🛠️ Armory
 
@@ -38,10 +37,6 @@
 | 🛰️ **SMAPS** | Secure management and tracking platform |
 | 🕶️ **EYEONIC** | Eyewear e-commerce application |
 
-## 🛡️ Defense grid
-
-<img src="./assets/threat.svg" width="100%" alt="Rogue AI NULL-9 blocked by a firewall" />
-
 ## 📡 Telemetry
 
 <div align="center">
@@ -50,12 +45,14 @@
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smumarmajeed&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 <img width="95%" src="https://streak-stats.demolab.com/?user=smumarmajeed&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
-## 🤝 Open a channel
+## 🤝 Open a Channel
 
 <a href="https://github.com/smumarmajeed">GitHub</a> •
 <a href="https://www.linkedin.com/in/umar-majeed">LinkedIn</a> •
 <a href="https://smumarmajeed.github.io/Portfolio/">Portfolio</a>
 
 ### ⚡ Code. Build. Learn. Repeat.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:A879FF,50:3DE8FF,100:071426&height=130&section=footer" alt="Footer wave" />
 
 </div>
