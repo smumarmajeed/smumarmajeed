@@ -1,61 +1,56 @@
-
 <div align="center">
 
-# 👋 Hey, I'm Umar Majeed
+<img src="./assets/hero.svg" width="100%" alt="Umar Majeed, Full Stack Developer" />
 
-### 💻 Computer Science Student | Backend & Full-Stack Developer
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Python+Developer;Backend+%26+Full-Stack+Developer;Building+AI-Powered+Applications;Always+Learning+Something+New!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3DE8FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Python+%2B+Flask+%2B+Flutter;Building+AI-Powered+Applications;AEGIS%3A+Ready+for+the+next+mission" alt="Typing animation" />
 
 <br/>
 
-<a href="https://github.com/smumarmajeed">
-  <img src="https://komarev.com/ghpvc/?username=smumarmajeed&label=Profile%20Views&color=blueviolet&style=flat" />
-</a>
+<img src="https://komarev.com/ghpvc/?username=smumarmajeed&label=Visitors+scanned&color=blueviolet&style=for-the-badge" alt="Profile views" />
 
 </div>
 
----
+## 🧬 Pilot file
 
-## 🚀 About Me
-
-- 🎓 BSCS Student at KIET
-- 💻 Interested in Backend & Full-Stack Development
+- 🎓 BSCS student at KIET
+- 💻 Full Stack Developer with a love for backend work
 - 🐍 Working with Python, Flask and REST APIs
 - 🤖 Exploring AI, LLMs and Generative AI
-- 🔐 Interested in Cybersecurity
+- 🔐 Interested in cybersecurity
 - 🌱 Constantly building real-world projects
 
-## 🛠️ Tech Stack
+## ⚙️ Active modules
+
+<img src="./assets/modules.svg" width="100%" alt="Frontend, backend, mobile and AI modules" />
+
+## 🛠️ Armory
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,java,dart,flutter,react,angular,nodejs,html,css,js,cs,dotnet,mongodb,mysql,firebase,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,flask,java,dart,flutter,react,angular,nodejs,html,css,js,cs,dotnet,mongodb,mysql,firebase,git,github,vscode&perline=10" alt="Tech stack" />
 </p>
 
-## 💻 Featured Projects
+## 🚀 Missions
 
-- **BizMind AI** – AI-powered Flutter application.
-- **Smart Assessment** – AI-based assessment generation system.
-- **SMAPS** – Secure management and tracking platform.
-- **EYEONIC** – Eyewear e-commerce application.
+| Mission | Briefing |
+|---|---|
+| 🧠 **BizMind AI** | AI-powered Flutter application |
+| 📝 **Smart Assessment** | AI-based assessment generation system |
+| 🛰️ **SMAPS** | Secure management and tracking platform |
+| 🕶️ **EYEONIC** | Eyewear e-commerce application |
 
-## 📊 GitHub Statistics
+## 🛡️ Defense grid
 
-<div align="center">
+<img src="./assets/threat.svg" width="100%" alt="Rogue AI NULL-9 blocked by a firewall" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=smumarmajeed&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smumarmajeed&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=smumarmajeed&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
+## 📡 Telemetry
 
 <div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=smumarmajeed&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smumarmajeed&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img width="95%" src="https://streak-stats.demolab.com/?user=smumarmajeed&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+
+## 🤝 Open a channel
 
 <a href="https://github.com/smumarmajeed">GitHub</a> •
 <a href="https://www.linkedin.com/in/umar-majeed">LinkedIn</a> •
